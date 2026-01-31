@@ -2,6 +2,8 @@
 
 A five-layer memory system for AI agents. Gives agents persistent, searchable, structured memory that improves over time.
 
+**Also available as a [Moltbot Skill](SKILL.md)** — drop into any OpenClaw agent.
+
 ## Architecture
 
 ```
